@@ -1,0 +1,46 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Security and credentials
+.env
+.env.*
+!.env.example
+profiles.yml
+*.pem
+*.key
+
+# Generated data
+data/source/*
+data/landing/*
+data/rejected/*
+
+# Airflow
+airflow/logs/
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Machine learning
+mlruns/
+*.pkl
+*.joblib
+
+# VSCode
+.vscode/
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Additional protection for later phases
+.venv-*/
+*.p8
+*.p12
+*.pfx
+keys/
