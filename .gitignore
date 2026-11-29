@@ -44,3 +44,7 @@ Thumbs.db
 *.p12
 *.pfx
 keys/
+
+api/
+tests/
+scripts/test_api_connection.py
